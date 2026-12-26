@@ -1,10 +1,11 @@
 # Hi, I'm Bahador
 
-Full-stack product engineer in London. I've spent five years building production web products in TypeScript, and I'm now doing an MSc in Artificial Intelligence at Brunel University London.
+Full-stack software engineer in London, finishing an MSc in Artificial Intelligence at Brunel in May 2027. I've built web products alongside my studies for about five years, mostly in TypeScript, and I enjoy backend and infrastructure work most.
 
-- I co-founded [Simorgh](https://www.simoorgh.dev/en), where I built and run [Nobatix](https://nobatix.ir), a booking and business management SaaS for salons (NestJS, PostgreSQL, Redis, React)
-- Before that I was frontend lead at CRSTRIP, running about 8 white-label flight booking sites from one Nuxt codebase at around 1,000 bookings a month
-- I'm looking for software engineering roles in London, full-stack or AI
+- I co-founded [Simorgh](https://www.simoorgh.dev/en), a small product studio. There I designed Fleet, the platform that runs our projects, and built it with AI coding agents. It looks after 13 projects on 7 servers
+- I built the backend of [Nobatix](https://nobatix.ir), a booking platform for salons, now online as a showcase (NestJS, PostgreSQL, Redis)
+- Before that I spent two years at CRSTRIP, a flight booking platform, where I joined as a junior and was leading the frontend team of three by the time I left
+- I'm looking for software engineering roles in London from summer 2027: backend, full-stack, infrastructure or AI
 
 **Stack:** TypeScript, React / Next.js, Vue / Nuxt, NestJS, Node.js, PostgreSQL, Prisma, Redis, Docker, Python, PyTorch
 
