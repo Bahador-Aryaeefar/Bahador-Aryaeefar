@@ -2,7 +2,7 @@
 
 Full-stack product engineer in London. I've spent five years building production web products in TypeScript, and I'm now doing an MSc in Artificial Intelligence at Brunel University London.
 
-- I co-founded [Simorgh](https://simoorgh.dev), where I built and run [Nobatix](https://nobatix.ir), a booking and business management SaaS for salons (NestJS, PostgreSQL, Redis, React)
+- I co-founded [Simorgh](https://www.simoorgh.dev/en), where I built and run [Nobatix](https://nobatix.ir), a booking and business management SaaS for salons (NestJS, PostgreSQL, Redis, React)
 - Before that I was frontend lead at CRSTRIP, running about 8 white-label flight booking sites from one Nuxt codebase at around 1,000 bookings a month
 - I'm looking for software engineering roles in London, full-stack or AI
 
@@ -22,4 +22,4 @@ Full-stack product engineer in London. I've spent five years building production
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/bahador-aryaeefar/) · [Portfolio](https://arch.bahadoor.dev) · bahadoraryaeefar@gmail.com
+[LinkedIn](https://www.linkedin.com/in/bahador-aryaeefar/) · [Thesis simulator](https://arch.simoorgh.dev) · bahadoraryaeefar@gmail.com
